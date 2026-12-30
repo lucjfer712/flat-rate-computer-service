@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Flat Rate Computer Service — Computer Repair in Burien &amp; Seattle, WA</title>
-<meta name="description" content="Premium computer repair at competitive flat-rate prices in Burien and the Seattle area. Laptop & PC repair, upgrades, virus removal, data recovery. Call (206) 462-9617.">
+<meta name="description" content="Flat-rate computer repair in Burien & Seattle: PC check and clean up $19.99, flat rate service $44.99, express +$10, in-home service free within 5 miles. Platinum membership $9.99/month. Call (206) 462-9617.">
 <meta property="og:title" content="Flat Rate Computer Service — Burien & Seattle">
-<meta property="og:description" content="Computer repair at a clear flat rate. No hourly meter, no surprises. Call (206) 462-9617.">
+<meta property="og:description" content="PC check & clean up $19.99 · Flat rate service $44.99 · In-home free within 5 miles. No hourly meter, no surprises. Call (206) 462-9617.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Crect x='10' y='14' width='44' height='30' rx='4' fill='none' stroke='%23ffb020' stroke-width='4'/%3E%3Cpath d='M24 54h16M32 44v10' stroke='%232dd4bf' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ComputerRepairService","name":"Flat Rate Computer Service","telephone":"+1-206-462-9617","email":"tri.taka.nguyen.work@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1212 S 130th Pl","addressLocality":"Burien","addressRegion":"WA","postalCode":"98168","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Sunday"],"opens":"17:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"15:00","closes":"20:00"}],"sameAs":["https://www.facebook.com/profile.php?id=61558063760247"],"areaServed":["Burien","SeaTac","Des Moines","Tukwila","Seattle"]}
+{"@context":"https://schema.org","@type":"ComputerRepairService","name":"Flat Rate Computer Service","telephone":"+1-206-462-9617","email":"tri.taka.nguyen.work@gmail.com","address":{"@type":"PostalAddress","streetAddress":"1212 S 130th Pl","addressLocality":"Burien","addressRegion":"WA","postalCode":"98168","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Sunday"],"opens":"17:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"15:00","closes":"20:00"}],"sameAs":["https://www.facebook.com/profile.php?id=61558063760247"],"areaServed":["Burien","SeaTac","Des Moines","Tukwila","Seattle"],"priceRange":"$19.99-$44.99","makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"PC check and clean up"},"price":"19.99","priceCurrency":"USD"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Flat rate service"},"price":"44.99","priceCurrency":"USD"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Platinum membership"},"price":"9.99","priceCurrency":"USD"}]}
 </script>
 <style>
 :root{--bg:#0a101d;--bg2:#0e1729;--card:#121d33;--card2:#16233d;--line:#243355;--text:#eef3fc;--muted:#a7b7d4;--accent:#ffb020;--accent-d:#e89a00;--teal:#2dd4bf;--red:#f87171;--radius:16px;--shadow:0 18px 44px rgba(0,0,0,.38)}
@@ -56,6 +56,19 @@ h2{font-size:clamp(1.55rem,3vw,2.05rem);line-height:1.2;margin-bottom:10px}
 .price-frame{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--shadow)}
 .price-frame img{width:100%;height:auto;display:block;border-radius:12px;cursor:zoom-in}
 .price-note{text-align:center;color:var(--muted);font-size:.92rem;margin-top:16px}
+.price-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-bottom:26px;text-align:left}
+.price-card{position:relative;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.price-card.featured{border-color:rgba(255,176,32,.55);box-shadow:0 14px 34px rgba(255,176,32,.12)}
+.price-card .tag{position:absolute;top:-11px;right:18px;background:linear-gradient(180deg,var(--accent),var(--accent-d));color:#1d1400;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+.price-card h3{font-size:1.05rem;margin-bottom:4px}
+.price-card .amount{font-size:2.15rem;font-weight:800;color:var(--accent);line-height:1.15;margin:6px 0 8px}
+.price-card .amount small{font-size:.95rem;color:var(--muted);font-weight:600}
+.price-card p{color:var(--muted);font-size:.94rem}
+.member{margin-top:26px;background:linear-gradient(120deg,rgba(124,58,237,.28),rgba(219,39,119,.18));border:1px solid rgba(196,141,255,.45);border-radius:20px;padding:34px;text-align:center}
+.member h3{font-size:1.45rem;margin-bottom:6px}
+.member .amount{font-size:2.3rem;font-weight:800;color:var(--accent);line-height:1.15}
+.member .amount small{font-size:1rem;color:var(--muted);font-weight:600}
+.member p{color:var(--muted);max-width:620px;margin:10px auto 22px}
 .price-fallback{text-align:center;padding:44px 26px}
 .price-fallback .big{font-size:1.35rem;font-weight:800;margin-bottom:10px}
 .price-fallback p{color:var(--muted);max-width:520px;margin:0 auto 24px}
@@ -95,21 +108,22 @@ footer .flogo{font-weight:800;color:var(--text);margin-bottom:6px}
 <body>
 <header><div class="wrap nav">
   <a class="logo" href="#"><span class="mark">🖥️</span><span style="color:var(--text)">Flat Rate <span>Computer Service</span><small>Burien · Seattle, WA</small></span></a>
-  <nav><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#how">How it works</a><a href="#visit">Hours &amp; Location</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#membership">Membership</a><a href="#how">How it works</a><a href="#visit">Hours &amp; Location</a><a href="#contact">Contact</a></nav>
   <a class="btn" href="tel:+12064629617">📞 (206) 462-9617</a>
 </div></header>
 
 <div class="hero"><div class="wrap">
   <div class="eyebrow">Computer Repair · Burien &amp; Seattle Area</div>
   <h1>Computer repair at a <em>clear flat rate</em> — no surprises.</h1>
-  <p class="lead">Premium computer repair services at competitive prices. Tell us what's wrong, get one straightforward flat-rate quote before any work begins, and get back to your day.</p>
+  <p class="lead">Premium computer repair at competitive prices: PC check &amp; clean up <strong>$19.99</strong>, flat rate service <strong>$44.99</strong>, and in-home service free within 5 miles. One clear price, agreed before any work begins.</p>
   <div class="cta">
     <a class="btn" href="tel:+12064629617">📞 Call (206) 462-9617</a>
     <a class="btn ghost" href="https://www.facebook.com/profile.php?id=61558063760247" target="_blank" rel="noopener">💬 Message us on Facebook</a>
   </div>
   <div class="badges">
     <span class="badge">📍 1212 S 130th Pl, Burien, WA</span>
-    <span class="badge">💲 Flat-rate pricing — quote first</span>
+    <span class="badge">💲 Flat rate service $44.99</span>
+    <span class="badge">🏠 In-home free within 5 miles</span>
     <span class="badge" id="openBadge">🕐 Checking hours…</span>
   </div>
 </div></div>
@@ -117,32 +131,56 @@ footer .flogo{font-weight:800;color:var(--text);margin-bottom:6px}
 <section id="services"><div class="wrap">
   <div class="kicker">What we fix</div>
   <h2>Services</h2>
-  <p class="sub">From a laptop that won't start to a PC that needs a fresh lease on life — bring it in and we'll take care of it.</p>
+  <p class="sub">Simple flat-rate services with the price up front — no hourly meter, no surprises.</p>
   <div class="grid">
-    <div class="card"><div class="icon">🛠️</div><h3>Computer &amp; Laptop Repair</h3><p>Diagnosis and repair for desktops and laptops: won't power on, crashing, overheating, broken parts.</p></div>
-    <div class="card"><div class="icon">⚡</div><h3>Speed-Up &amp; Upgrades</h3><p>Slow computer? SSD and memory upgrades, cleanup and tune-up to make an old machine feel new again.</p></div>
-    <div class="card"><div class="icon">🦠</div><h3>Virus &amp; Malware Removal</h3><p>Clean out viruses, pop-ups and junk software, and set up protection so it stays clean.</p></div>
-    <div class="card"><div class="icon">💾</div><h3>Data Backup &amp; Recovery</h3><p>Help backing up your photos and files, and recovering data from a failing drive where possible.</p></div>
-    <div class="card"><div class="icon">🪟</div><h3>Windows &amp; Software Setup</h3><p>Fresh Windows installs, software setup, email and printer configuration — ready to use when you pick it up.</p></div>
-    <div class="card"><div class="icon">🖥️</div><h3>Computer Store</h3><p>Looking for a computer or parts? Ask us what's available and what fits your budget.</p></div>
+    <div class="card"><div class="icon">🔍</div><h3>PC Check &amp; Clean Up — $19.99</h3><p>A full check of your PC plus a clean up, so you know exactly what's going on with your machine.</p></div>
+    <div class="card"><div class="icon">🛠️</div><h3>Flat Rate Service — $44.99</h3><p>Our standard repair service at one flat price, agreed before we start. No hourly meter running.</p></div>
+    <div class="card"><div class="icon">⚡</div><h3>Express Service — +$10</h3><p>In a hurry? Add express service for just $10 extra and jump the queue.</p></div>
+    <div class="card"><div class="icon">🏠</div><h3>In-Home Service</h3><p>Free within a 5-mile radius; beyond that it's just +$6 per extra mile.</p></div>
+    <div class="card"><div class="icon">🖥️</div><h3>Pre-Built PCs for Sale</h3><p>Looking for a ready-to-go computer? Ask us about our pre-built PCs and what fits your budget.</p></div>
+    <div class="card"><div class="icon">🎮</div><h3>PC Build Consulting</h3><p>Planning a custom build? Build consulting is available for members only — see Platinum membership below.</p></div>
   </div>
 </div></section>
 
 <section class="alt" id="pricing"><div class="wrap">
   <div class="kicker" style="text-align:center">No hourly meter</div>
   <h2 style="text-align:center">Flat-rate pricing</h2>
-  <p class="sub" style="margin-left:auto;margin-right:auto;text-align:center">One clear price per job, agreed before we start. Tap the price list to view it full-screen.</p>
+  <p class="sub" style="margin-left:auto;margin-right:auto;text-align:center">One clear price per job, agreed before we start.</p>
+  <div class="price-cards">
+    <div class="price-card">
+      <h3>🔍 PC Check &amp; Clean Up</h3>
+      <div class="amount">$19.99</div>
+      <p>Full PC check and clean up — know exactly what's going on with your machine.</p>
+    </div>
+    <div class="price-card featured">
+      <span class="tag">Most popular</span>
+      <h3>🛠️ Flat Rate Service</h3>
+      <div class="amount">$44.99</div>
+      <p>Standard repair at one flat price. Need it faster? Express service is only +$10 extra.</p>
+    </div>
+    <div class="price-card">
+      <h3>🏠 In-Home Service</h3>
+      <div class="amount">Free <small>within 5 miles</small></div>
+      <p>We come to you — free within a 5-mile radius, then just +$6 per extra mile.</p>
+    </div>
+  </div>
   <div class="price-wrap">
     <div class="price-frame">
-      <!-- Pricing image from the Facebook Page. Drop the file at assets/pricing.jpg and it appears here automatically. -->
-      <img id="priceImg" src="assets/pricing.jpg" alt="Flat Rate Computer Service price list" loading="lazy">
+      <img id="priceImg" src="assets/pricing.jpg" alt="Flat Rate Computer Service price list: PC check and clean up $19.99, flat rate service $44.99, express service extra $10, in-home service free within 5 miles plus $6 per extra mile, pre-built PCs for sale, PC build consulting for members only, Platinum membership $9.99/month or $109.99/year" loading="lazy">
       <div class="price-fallback" id="priceFallback" hidden>
         <div class="big">💲 Get your flat-rate quote</div>
         <p>Pricing is flat-rate per job. Call or message us with your computer problem and we'll quote one clear price before any work begins.</p>
         <a class="btn" href="tel:+12064629617">📞 Call (206) 462-9617</a>
       </div>
     </div>
-    <p class="price-note">Prices may vary by model and parts needed — your quote is confirmed before work starts.</p>
+    <p class="price-note">Official price list — tap to view full-screen. Also available: pre-built PCs for sale, and PC build consulting for members only.</p>
+  </div>
+  <div class="member" id="membership">
+    <div class="kicker">⭐ Platinum Member</div>
+    <h3>Save more with membership</h3>
+    <div class="amount">$9.99<small>/month</small></div>
+    <p>Or save more with <strong>$109.99/year</strong>. Members get PC build consulting and member pricing — ask us how to join.</p>
+    <a class="btn" href="tel:+12064629617">📞 Ask about membership</a>
   </div>
 </div></section>
 
@@ -196,7 +234,7 @@ footer .flogo{font-weight:800;color:var(--text);margin-bottom:6px}
   </div>
   <div class="banner" style="margin-top:26px">
     <h2>Computer acting up?</h2>
-    <p>Call now for a flat-rate quote — most problems are cheaper to fix than to replace.</p>
+    <p>PC check &amp; clean up $19.99, flat rate service $44.99 — most problems are cheaper to fix than to replace.</p>
     <a class="btn" href="tel:+12064629617">📞 Call (206) 462-9617</a>
   </div>
 </div></section>
